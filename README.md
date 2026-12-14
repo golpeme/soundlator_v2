@@ -16,6 +16,9 @@ setup.bat
 | ImPlot | v1.1 | graphs |
 | GLFW | 3.5.1 | window and input (only windows) |
 
+## Demoreel
+https://youtu.be/sQWkhd-xTRU
+
 ## Credits
 
 - `preloaded_sound_funcs.h/.cc`: wave functions (sine, square, saw, triangle,
