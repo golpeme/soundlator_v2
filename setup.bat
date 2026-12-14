@@ -1,7 +1,4 @@
 @echo off
-rem Genera build\soundlator.sln (se abre con Visual Studio 2022 y 2026).
-rem El toolset se elige segun el Visual Studio mas reciente instalado:
-rem   VS2022 -> v143, VS2026 -> v145. Se puede forzar: setup.bat v143
 pushd %~dp0
 
 set TOOLSET=%1
