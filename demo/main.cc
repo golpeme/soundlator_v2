@@ -284,7 +284,7 @@ static void DrawMusicPanel(snd::Audio& audio, const std::vector<VoiceEntry>& voi
 			"world2_intro", "world2_loop", "world3_intro", "world3_loop" };
 
 		if (!audio.isBranchPlaying()) {
-			if (ImGui::Button("Play branching")) audio.plaayBranching();
+			if (ImGui::Button("Play branching")) audio.playBranching();
 		}
 		else {
 			if (ImGui::Button("Stop branching")) audio.stopBranching();

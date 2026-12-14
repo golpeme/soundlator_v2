@@ -495,7 +495,7 @@ private:
 
 	/**
 	 * @brief Chooses the segment to play after the current one
-	 * @return The current segment's @c next if the song has not changed,
+	 * @return The current segment's next if the song has not changed,
 	 * otherwise the first segment of the requested song
 	 */
 	std::size_t pickNextSegment() const;
