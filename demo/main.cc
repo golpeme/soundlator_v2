@@ -364,7 +364,8 @@ int main(int, char**)
 	std::vector<SoundEntry> sounds = {
 		{ "assets/mono/pepe_mono.wav" },
 		{ "assets/stereo/pepe_stereo.wav" },
-		{ "assets/mono/dnb_170bpm_mono.wav" }
+		{ "assets/mono/dnb_170bpm_mono.wav" },
+		{ "assets/stereo/not_a_tuna_stereo.wav"},
 	};
 
 	for (SoundEntry& sound : sounds) {
