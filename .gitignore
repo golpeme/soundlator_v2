@@ -1,0 +1,45 @@
+#build output
+/build/
+/bin/
+/bin-int/
+/obj/
+
+#premake generated projects
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+Makefile
+*.make
+
+#vs
+.vs/
+*.suo
+*.user
+*.VC.db
+*.VC.opendb
+*.ipch
+*.pdb
+*.ilk
+*.idb
+*.obj
+*.tlog
+*.log
+
+
+#doxygen output
+/html/
+/latex/
+/docs/html/
+/docs/latex/
+/docs/doxygen_warnings.txt
+
+#imgui
+imgui.ini
+
+#editors / os
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store

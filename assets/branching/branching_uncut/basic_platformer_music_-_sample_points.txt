@@ -1,0 +1,25 @@
+LOOP POINTS FOR EACH SONG
+=========================================================
+Each of the 3 world songs has 2 parts: an intro and a loop.
+Both parts connect seamlessly and form the whole song.
+This file lists the exact samples where the 2 parts for
+each song are located in the complete song.
+
+
+World 1:
+-----------------------------
+ Intro: Sample 0 to 338729
+ Loop:  Sample 338730 to end
+
+World 2:
+-----------------------------
+ Intro: Sample 0 to 192481
+ Loop:  Sample 192482 to end
+
+World 3:
+-----------------------------
+ Intro: Sample 0 to 184252
+ Loop:  Sample 184253 to end
+
+
+As for the title song, it has no intro so all of it is a loop.
