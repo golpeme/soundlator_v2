@@ -30,6 +30,7 @@ https://youtu.be/sQWkhd-xTRU
 ### Sound assets
 - **Sounds**
   - `dnb_170bpm_mono.wav` (https://freesound.org).
+  - `not_a_tuna_stereo.wav` (https://www.youtube.com/watch?v=EE-8loq2FvI&list=RDEE-8loq2FvI&start_radio=1) Tekken Tag Tournament 2 OST.
 - **Layering** (`assets/layering/`): buscar en clase
 - **Branching** (`assets/branching/`): "Basic Platformer music" by Vircon32 (Carra),
   CC-BY 4.0, https://opengameart.org/node/169184.
